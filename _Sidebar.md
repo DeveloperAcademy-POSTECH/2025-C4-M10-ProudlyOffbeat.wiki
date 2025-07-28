@@ -1,18 +1,27 @@
-# 🏠 Home
+<p align="center">
+  <strong>📚 Proudly Different Wiki</strong><br/>
+  <em>2025-C4-M10 Challenge</em>
+</p>
+
+---
+
+### 🏠 <strong>Home</strong>
 - [프로젝트 개요](Home)
 
-# 📝 회의록 (Meeting Notes)
 <details>
+<summary><strong>📝 회의록 (Meeting Notes)</strong></summary>
+
 - [07.22 회의](Meeting/07-22)
 - [07.23 회의](Meeting/07-23)
 - [07.24 회의](Meeting/07-24)
 - [07.25 회의](Meeting/07-25)
 - [07.26 회의](Meeting/07-26)
 - [07.27 회의](Meeting/07-27)
+
 </details>
 
 <details>
-<summary>🚀 Challenge 4: Apple Technology</summary>
+<summary><strong>🚀 Challenge 4: Apple Technology</strong></summary>
 
 - [개요 및 주제정의](Challenge4/Overview)
 - [기획 배경 및 목적](Challenge4/Background)
@@ -29,7 +38,7 @@
 </details>
 
 <details>
-<summary>🎨 디자인</summary>
+<summary><strong>🎨 디자인</strong></summary>
 
 - [UI/UX 기획안](Design/UX)
 - [iPad 화면 흐름](Design/iPadFlow)
@@ -38,7 +47,7 @@
 </details>
 
 <details>
-<summary>🧪 테스트 및 회고</summary>
+<summary><strong>🧪 테스트 및 회고</strong></summary>
 
 - [버그 및 테스트 기록](Review/Bugs)
 - [회고 및 느낀점](Review/Reflection)
@@ -46,9 +55,15 @@
 </details>
 
 <details>
-<summary>🙌 팀 정보</summary>
+<summary><strong>🙌 팀 정보</strong></summary>
 
 - [Proudly Different 소개](Team/Intro)
 - [역할 분담](Team/Roles)
 
 </details>
+
+---
+
+<p align="center" style="font-size: 12px; color: gray;">
+Made with 💡 by Team Proudly Different
+</p>

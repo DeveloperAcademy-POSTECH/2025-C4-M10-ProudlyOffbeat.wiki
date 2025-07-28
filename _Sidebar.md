@@ -59,5 +59,5 @@
 
 ---
 <p align="center">
-  <sub><i>Made by Team Proudly Different</i></sub>
+  <sub>Made by Team Proudly Different</sub>
 </p>

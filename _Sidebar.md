@@ -2,7 +2,7 @@
 - [프로젝트 개요](Home)
 
 <details>
-<summary>📝 회의록 (Meeting Notes)</summary>
+# 📝 회의록 (Meeting Notes)
 
 - [07.22 회의](Meeting/07-22)
 - [07.23 회의](Meeting/07-23)

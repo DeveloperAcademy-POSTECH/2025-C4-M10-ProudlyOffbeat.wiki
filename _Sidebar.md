@@ -58,5 +58,5 @@
 ---
 
 <p align="center" style="font-size: 12px; color: gray;">
-Made with 💡 by Team Proudly Different
+Made by Team Proudly Different
 </p>

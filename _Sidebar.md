@@ -6,7 +6,7 @@
 <details>
 <summary><strong>📝 회의록 (Meeting Notes)</strong></summary>
 
-- [07.22 회의](Meeting/07-22)
+- [07.22 회의](Meeting-07-22)
 - [07.23 회의](Meeting/07-23)
 - [07.24 회의](Meeting/07-24)
 - [07.25 회의](Meeting/07-25)
